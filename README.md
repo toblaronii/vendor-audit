@@ -1,21 +1,17 @@
 # VendorAudit
 
-**TODO: Add description**
+Small POC for auditing packages. We keep track of packages that we move into our own codebase in a JSON file `static/vendored_packages.json` which we use to query OSV for advisories.
 
-## Installation
+## Usage
 
-If [available in Hex](https://hex.pm/docs/publish), the package can be installed
-by adding `vendor_audit` to your list of dependencies in `mix.exs`:
-
-```elixir
-def deps do
-  [
-    {:vendor_audit, "~> 0.1.0"}
-  ]
-end
+```sh
+mix deps.get
+mix vendor_audit
 ```
 
-Documentation can be generated with [ExDoc](https://github.com/elixir-lang/ex_doc)
-and published on [HexDocs](https://hexdocs.pm). Once published, the docs can
-be found at <https://hexdocs.pm/vendor_audit>.
+This prints the packages that have advisories, along with the advisory IDs. Pass a path to audit a different file: `mix vendor_audit path/to/packages.json`.
 
+## References
+
+- https://app.notion.com/p/duffel/How-does-mix-hex-audit-work-43d15ea949aa8041b605fba50bc74bd7?source=copy_link
+- https://google.github.io/osv.dev/post-v1-querybatch/

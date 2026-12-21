@@ -13,5 +13,5 @@ This prints the packages that have advisories, along with the advisory IDs. Pass
 
 ## References
 
-- https://app.notion.com/p/duffel/How-does-mix-hex-audit-work-43d15ea949aa8041b605fba50bc74bd7?source=copy_link
-- https://google.github.io/osv.dev/post-v1-querybatch/
+- [notion doc](https://app.notion.com/p/duffel/How-does-mix-hex-audit-work-43d15ea949aa8041b605fba50bc74bd7?source=copy_link)
+- [OSV API Docs](https://google.github.io/osv.dev/post-v1-querybatch/)
